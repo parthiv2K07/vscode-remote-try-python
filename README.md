@@ -110,3 +110,13 @@ contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additio
 
 Copyright © Microsoft Corporation All rights reserved.<br />
 Licensed under the MIT License. See LICENSE in the project root for license information.
+
+## 🐳 Running with Docker
+
+You can now run this project easily using Docker.
+
+**Steps:**
+
+1. Build the Docker image:
+   ```bash
+   docker build -t my-docker-app .
